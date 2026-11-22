@@ -62,7 +62,7 @@
 <div class="wrap doc-head">
   <div class="eyebrow" data-lang-zh>隱私權政策</div><div class="eyebrow" data-lang-en>Privacy Policy</div>
   <h1><span data-lang-zh>你的名片資料，<br>僅保存於你的裝置。</span><span data-lang-en>Your card data stays<br>on your device.</span></h1>
-  <p><span data-lang-zh>最後更新日期：2026 年 10 月 2 日</span><span data-lang-en>Last updated: October 2, 2026</span></p>
+  <p><span data-lang-zh>最後更新日期：2026 年 11 月 22 日</span><span data-lang-en>Last updated: November 22, 2026</span></p>
 </div>
 
 <div class="wrap">
@@ -87,7 +87,7 @@
       <h2>2. 名片資料之儲存</h2>
       <p>您掃描或匯入的每一張名片——包含辨識所得之姓名、公司、職稱、電話、電子郵件、網址、地址、LINE ID、統一編號、備註，以及名片正反面之原始影像——預設僅儲存於您裝置的本機資料庫。若您開啟「iCloud 同步」，這些資料會另存一份於您個人的 iCloud 私人資料庫，供您的裝置間同步（詳見第 9 節）。</p>
       <ul>
-        <li>上述資料<strong>不會</strong>上傳至開發者或任何第三方之伺服器。</li>
+        <li>上述資料<strong>不會</strong>上傳至開發者或任何第三方之伺服器。唯一例外是「補公司資料」查詢時送出的公司名稱或統一編號（詳見第 9 節）。</li>
         <li>開發者未設置後端系統或資料庫，<strong>無任何途徑</strong>存取您的名片內容。</li>
         <li>當您自裝置移除本 App 時，本機資料將一併刪除；若曾開啟 iCloud 同步，存於您 iCloud 的資料由您透過 iOS 的 iCloud 設定管理。</li>
       </ul>
@@ -122,10 +122,11 @@
       <p>本 App 提供「CardVault Pro」一次性購買（非消耗性 App 內購買），用以解鎖無限名片張數。購買、付款與恢復購買全程由 Apple 的 App Store 處理；開發者不會取得您的付款資訊、Apple ID 或任何個人資料。本 App 僅透過 Apple 的 StoreKit 於您的裝置上確認購買狀態，以解鎖相應功能。</p>
 
       <h2>9. 網路連線與第三方服務</h2>
-      <p>本 App 未串接任何開發者後端伺服器，亦未整合任何第三方之分析、廣告或追蹤服務，且不使用 Cookie。本 App 僅在下列情況使用網路，且均透過 Apple 的服務：</p>
+      <p>本 App 未串接任何開發者後端伺服器，亦未整合任何第三方之分析、廣告或追蹤服務，且不使用 Cookie。本 App 僅在下列情況使用網路：</p>
       <ul>
         <li><strong>iCloud 同步（選用，預設關閉）</strong>：開啟後，本 App 會透過 Apple 的 iCloud 服務，將名片資料同步至您個人 Apple 帳號的私人 iCloud 資料庫。該資料存放於您自己的 iCloud 空間、受 Apple 的<a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">隱私權政策</a>規範，開發者無法讀取或存取。您可隨時於 App 設定中開啟或關閉。</li>
         <li><strong>App 內購買</strong>：當您購買或恢復購買 CardVault Pro 時，由 App Store 與 Apple 之伺服器連線處理（詳見第 8 節）。</li>
+        <li><strong>補公司資料</strong>：當您按下「補公司資料」，或開啟「智慧整理」（選用，預設關閉）後新增名片時，本 App 會向經濟部商工登記公示資料之公開 API（data.gcis.nat.gov.tw）查詢公司的登記名稱與統一編號。查詢<strong>只會送出公司名稱或統一編號</strong>，不包含姓名、電話、電子郵件、名片影像等其他名片內容；查詢結果僅儲存於您的裝置（及您開啟同步時的 iCloud）。本功能僅能查到在台灣登記之公司。</li>
       </ul>
       <p class="note">當您點選名片上之電話、Email、地址或 LinkedIn 連結時，係由您的裝置開啟對應之系統應用程式（電話、郵件、地圖、瀏覽器）；該等互動屬於您與各該服務之間之行為，本 App 不參與亦不記錄。</p>
 
@@ -165,7 +166,7 @@
       <h2>2. Storage of Business Card Data</h2>
       <p>Every card you scan or import — including the recognized name, company, title, phone number, email, website, address, LINE ID, tax ID, notes, and the original front and back images — is stored in your device's local database by default. If you enable "iCloud Sync," a copy is also kept in your personal private iCloud database so it can sync across your devices (see Section 9).</p>
       <ul>
-        <li>This data is <strong>never</strong> uploaded to the developer's or any third party's servers.</li>
+        <li>This data is <strong>never</strong> uploaded to the developer's or any third party's servers. The only exception is the company name or tax ID sent when you look up company info (see Section 9).</li>
         <li>The developer operates no backend system or database and has <strong>no way</strong> to access your card data.</li>
         <li>When you delete the App, its local data is removed with it; if you used iCloud Sync, the copy in your iCloud is managed by you through iOS iCloud settings.</li>
       </ul>
@@ -200,10 +201,11 @@
       <p>The App offers "CardVault Pro," a one-time (non-consumable) in-app purchase that unlocks unlimited cards. Purchasing, payment, and restoring purchases are handled entirely by Apple's App Store; the developer never receives your payment details, Apple ID, or any personal data. The App only checks your purchase status on your device through Apple's StoreKit to unlock the corresponding feature.</p>
 
       <h2>9. Network Connections and Third Parties</h2>
-      <p>The App connects to no developer backend server, integrates no third-party analytics, advertising, or tracking services, and does not use cookies. It uses the network only in the following cases, all through Apple services:</p>
+      <p>The App connects to no developer backend server, integrates no third-party analytics, advertising, or tracking services, and does not use cookies. It uses the network only in the following cases:</p>
       <ul>
         <li><strong>iCloud Sync (optional, off by default)</strong>: when enabled, the App uses Apple's iCloud service to sync your card data to the private iCloud database of your personal Apple account. That data resides in your own iCloud space, is governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>, and cannot be read or accessed by the developer. You can turn it on or off at any time in the App's settings.</li>
         <li><strong>In-app purchase</strong>: when you buy or restore CardVault Pro, the App Store connects to Apple's servers to process it (see Section 8).</li>
+        <li><strong>Company info lookup</strong>: when you tap "Fill In Company Info," or add a card while "Smart Organize" (optional, off by default) is on, the App queries the public API of Taiwan's Ministry of Economic Affairs company registry (data.gcis.nat.gov.tw) for the company's legal name and tax ID. <strong>Only the company name or tax ID is sent</strong> — never names, phone numbers, email addresses, card images, or any other card content. Results are stored only on your device (and in your iCloud if sync is on). Only companies registered in Taiwan can be found.</li>
       </ul>
       <p class="note">When you tap a phone number, email, address, or LinkedIn link on a card, your device opens the corresponding system app (Phone, Mail, Maps, or a browser). That interaction is between you and that service — the App does not participate in or record it.</p>
 
