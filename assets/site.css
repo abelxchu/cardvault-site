@@ -216,6 +216,8 @@ h2.sec-title{font-weight:800;letter-spacing:-.03em;font-size:clamp(29px,3.8vw,42
 .fields .f span{font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
 
 /* Feature grid */
+.mac-shot{margin:8px auto 0;max-width:1100px;}
+.mac-shot img{display:block;width:100%;height:auto;}
 .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px;}
 .feat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;}
 .feat .ic{width:44px;height:44px;border-radius:12px;background:var(--accent-tint);color:var(--accent-deep);display:grid;place-items:center;margin-bottom:17px;}
@@ -360,6 +362,7 @@ html[lang="en"] [data-lang-zh]{display:none!important;}
   .float-chip{left:calc(50% - 190px);bottom:70px;}
   .feature-big{grid-template-columns:1fr;gap:32px;}
   .feat-grid{grid-template-columns:1fr 1fr;}
+  .mac-feats{grid-template-columns:1fr;}
   .privacy-points{grid-template-columns:1fr;}
 }
 @media (max-width:760px){
