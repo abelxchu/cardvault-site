@@ -99,9 +99,8 @@ def render(releases):
 
 BODY = """<main>
 <div class="wrap cl-head">
-  <div class="eyebrow" data-lang-zh>更新紀錄</div><div class="eyebrow" data-lang-en>Changelog</div>
-  <h1><span data-lang-zh>每個版本，做了什麼。</span><span data-lang-en>What changed, version by version.</span></h1>
-  <p><span data-lang-zh>名片夾 CardVault 的更新內容。</span><span data-lang-en>Everything new in CardVault.</span></p>
+  <h1><span data-lang-zh>更新紀錄</span><span data-lang-en>Changelog</span></h1>
+  <p><span data-lang-zh>名片夾各版本的更新內容</span><span data-lang-en>What's new in each version of CardVault</span></p>
 </div>
 
 <div class="wrap cl-body">

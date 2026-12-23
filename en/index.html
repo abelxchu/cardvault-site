@@ -20,362 +20,147 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "CardVault", "alternateName": ["CardVault: Business Card Scan"], "description": "Scan business cards on iPhone, iPad and Mac. Names, companies and phone numbers are recognized on your device — offline, no account, no subscription.", "url": "https://cardvault-site.pages.dev/en/", "image": "https://cardvault-site.pages.dev/icon.png", "applicationCategory": "BusinessApplication", "operatingSystem": "iOS 17, iPadOS 17, macOS 14", "downloadUrl": "https://apps.apple.com/app/id6790775244", "installUrl": "https://apps.apple.com/app/id6790775244", "sameAs": ["https://apps.apple.com/app/id6790775244"], "inLanguage": ["zh-Hant", "en", "ja"], "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "TWD"}, {"@type": "Offer", "name": "CardVault Pro", "price": "150", "priceCurrency": "TWD"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does scanning need an internet connection?", "acceptedAnswer": {"@type": "Answer", "text": "No. Text recognition and field detection run entirely offline on your device — even in Airplane Mode. On devices that support Apple Intelligence, on-device AI identifies names, companies and titles; it doesn't go online either, and your data never leaves your phone."}}, {"@type": "Question", "name": "Do I need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. There's no account and no email to fill in — just download and scan. To sync across your iPhone, iPad and Mac, turn on iCloud sync; it uses your own Apple ID."}}, {"@type": "Question", "name": "Where is my card data stored?", "acceptedAnswer": {"@type": "Answer", "text": "On your device only, by default. With iCloud sync on, a copy is kept in your own private iCloud — still not a developer server, and the developer can't read it. See the Privacy Policy."}}, {"@type": "Question", "name": "Is CardVault free? Is Pro a subscription?", "acceptedAnswer": {"@type": "Answer", "text": "It's free to download with every feature included, for up to 15 cards. To keep more, Pro is a one-time purchase (NT$150, about US$5) that unlocks unlimited cards — not a subscription. See Pricing above."}}, {"@type": "Question", "name": "Is there a Mac version? Do I pay again?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Get it from the Mac App Store (macOS 14 or later). You don't pay again: Pro works on iPhone, iPad and Mac with the same Apple ID. Turn on iCloud Sync and your cards are the same on every device."}}]}</script>
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does scanning need an internet connection?", "acceptedAnswer": {"@type": "Answer", "text": "No. Text recognition and field detection run on your device, even in Airplane Mode. On devices that support Apple Intelligence, on-device AI identifies names, companies and titles, also without going online."}}, {"@type": "Question", "name": "Do I need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. You can scan as soon as you download it. Syncing across iPhone, iPad and Mac uses your own iCloud."}}, {"@type": "Question", "name": "Where is my card data stored?", "acceptedAnswer": {"@type": "Answer", "text": "On your device only, by default. With iCloud sync on, a copy is kept in your private iCloud, which the developer can't read. See the Privacy Policy."}}, {"@type": "Question", "name": "Is CardVault free? Is Pro a subscription?", "acceptedAnswer": {"@type": "Answer", "text": "It's free to download with every feature included, for up to 15 cards. Pro is a one-time purchase (NT$150, about US$5) for unlimited cards, not a subscription."}}, {"@type": "Question", "name": "Is there a Mac version? Do I pay again?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Get it from the Mac App Store (macOS 14 or later). Pro works on iPhone, iPad and Mac with the same Apple ID, so you don't pay again."}}]}</script>
+<meta name="theme-color" content="#1a2440">
 <link rel="icon" href="../icon.png" type="image/png">
 <link rel="apple-touch-icon" href="../icon.png">
 <link rel="preload" href="../assets/inter-v21-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/home.css">
 </head>
 <body>
 
-<!-- ============ HEADER ============ -->
-<header class="site" id="siteHeader">
-  <div class="wrap nav">
-    <a href="#top" class="logo"><img src="../icon.png" alt=""><span class="app-name">CardVault</span></a>
-    <div class="nav-right">
-      <a class="btn btn-dark btn-getapp" href="https://apps.apple.com/app/id6790775244" data-appstore>
-        <svg class="apple" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-        <span class="txt">Get the app</span>
-      </a>
-      <button class="btn btn-ghost btn-menu" id="menuBtn" aria-haspopup="true" aria-expanded="false" aria-label="Menu">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-        <span class="txt">Menu</span>
-      </button>
+<header class="top" id="top">
+  <div class="in">
+    <nav class="bar">
+      <a class="brand" href="#top"><img src="../icon.png" alt="" width="256" height="256"><span class="app-name">CardVault</span></a>
+      <a class="hide" href="#features"><span>Features</span></a>
+      <a class="hide" href="#mac"><span>Mac</span></a>
+      <a class="hide" href="#pricing"><span>Pricing</span></a>
+      <a href="support/"><span>Support</span></a>
+      <a class="lang" data-set-lang="zh" hreflang="zh-Hant" href="../">中文</a>
+    </nav>
+    <div class="hero">
+      <div class="say">
+        <h1><span class="kind"><span>Business card scanner app</span></span> <span>Keep paper cards on your phone</span></h1>
+        <p><span>Names, companies, titles, phone numbers and emails are filled in for you to check and save. No account needed, and it works offline.</span></p>
+        <a class="get" href="https://apps.apple.com/app/id6790775244"><svg viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span>Download on the App Store</span></a>
+        <small><span>For iPhone, iPad and Mac. The first 15 cards are free.</span></small>
+      </div>
+      <div class="pile">
+        <img src="../img/paper-en.webp" alt="Paper business card: Evan Chou, Investment Manager, Velorin Capital" width="1100" height="629">
+        <div class="slip a"><b><span>Evan Chou</span></b><i>Velorin Capital</i></div>
+        <div class="slip b"><b><span>Anna Chen</span></b><i>Quillmere</i></div>
+        <div class="slip wine"><b><span>James Cheng</span></b><i><span>Xuhe International Co., Ltd.</span></i></div>
+        <div class="slip d"><b><span>Kevin Li</span></b><i><span>Jichuan Commercial Bank</span></i></div>
+        <div class="slip e"><b><span>Tina Huang</span></b><i><span>Cenxu Law Offices</span></i></div>
+        <div class="slip f"><b><span>Yusuke Oyama</span></b><i><span>Minashiro Trading Co.</span></i></div>
+      </div>
     </div>
   </div>
 </header>
 
-<!-- ============ MENU OVERLAY ============ -->
-<div class="menu-scrim" id="menuScrim"></div>
-<div class="menu-panel" id="menuPanel" role="dialog" aria-modal="true" aria-label="Menu">
-  <div class="menu-head">
-    <span>Menu</span>
-    <button class="menu-x" id="menuClose" aria-label="Close">
-      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
-    </button>
-  </div>
-  <nav>
-    <a href="#top"><span>Overview</span></a>
-    <a href="#features"><span>Features</span></a>
-    <a href="#mac"><span>Mac</span></a>
-    <a href="#screens"><span>Screenshots</span></a>
-    <a href="#pricing"><span>Pricing</span></a>
-    <a href="changelog/"><span>Changelog</span></a>
-  </nav>
-  <div class="menu-foot">
-    <div class="menu-foot-links">
-      <a href="support/"><span>Support</span></a>
-      <a href="privacy/"><span>Privacy</span></a>
-      <a href="mailto:abelhu.tw@gmail.com"><span>Contact</span></a>
-    </div>
-    
-    <a class="lang" data-set-lang="zh" hreflang="zh-Hant" href="../">中文</a>
-  </div>
-</div>
-
-<!-- ============ HERO ============ -->
-<a id="top"></a>
 <main>
-<div class="hero wrap">
-  <div class="hero-grid">
-    <div class="hero-copy">
-      <h1 class="hero-title">
-        <span class="badge"><span class="dot"></span><span>Business card scanner app · Works offline</span></span>
-        
-        <span>Snap a card.<br>It's instantly<br><em>digital.</em></span>
-      </h1>
-      <p class="hero-sub">
-        
-        <span>Turn the stack of cards on your desk into a clean, searchable address book. Names, companies, titles and phone numbers are recognized and filed automatically — all on your device. No account, no upload, works in Airplane Mode.</span>
-      </p>
-      <div class="hero-cta">
-        <a class="appstore" href="https://apps.apple.com/app/id6790775244" data-appstore>
-          <svg class="apple" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-          <span class="lbl"><small>Download on the</small><b>App Store</b></span>
-        </a>
-        <span class="cta-note"><span>Free download · No account · iPhone, iPad &amp; Mac</span></span>
-      </div>
-    </div>
-
-    <div class="hero-visual">
-      <div class="blob"></div>
-      <div class="float-chip">
-        <div class="k"><span>Needs internet?</span></div>
-        <div class="v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Not at all</span></div>
-      </div>
-      
-      <img class="phone-mockup" src="../img/hero-en.webp" alt="CardVault's card wall: cards colored by company, stacked Wallet-style" width="600" height="1224">
-    </div>
-  </div>
-</div>
-
-<!-- ============ BIG FEATURE: scan ============ -->
-<section id="scan">
-  <div class="wrap">
-    <div class="feature-big">
-      <div>
-        <div class="eyebrow">Scan &amp; file</div>
-        <h2><span>Point at a card. It handles the rest.</span></h2>
-        <p>
-           <span>Edges are detected and perspective corrected, front and back saved together. Text recognition runs on your device — and on devices that support Apple Intelligence, on-device AI picks out names, companies and titles even more accurately.</span></p>
-        <div class="steps">
-          <div class="step"><span class="n">1</span><span class="stx"><b>Scan the card</b><span>With the camera or from your photos — front and back together</span></span></div>
-          <div class="step"><span class="n">2</span><span class="stx"><b>Fields fill themselves</b><span>Name, company, title, phone (with extension), email, website, address, LINE ID</span></span></div>
-          <div class="step"><span class="n">3</span><span class="stx"><b>Check and save</b><span>Edit any field, or add it straight to iPhone Contacts</span></span></div>
-        </div>
-      </div>
-      <div class="scan-demo" aria-hidden="true">
-        <div class="paper-card">
-          <i class="corner c1"></i><i class="corner c2"></i><i class="corner c3"></i><i class="corner c4"></i>
-          <div class="co">Example Lab</div>
-          <div><div class="nm">Amy Hsu</div><div class="tt">Product Designer</div></div>
-          <div class="ct">amy.hsu@examplelab.com<br>examplelab.com</div>
-        </div>
-        <div class="scan-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg><span>Recognized on-device</span></div>
-        <div class="fields">
-          <div class="f"><small>Name</small><span>Amy Hsu</span></div>
-          <div class="f"><small>Company</small><span>Example Lab</span></div>
-          <div class="f"><small>Title</small><span>Product Designer</span></div>
-          <div class="f"><small>Email</small><span>amy.hsu@examplelab.com</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FEATURE GRID ============ -->
-<section id="features">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="eyebrow">Features</div>
-      <h2 class="sec-title"><span>From one card to your whole network.</span></h2>
-      <p class="sec-sub"><span>Scanning is just the start. Organize, search, exchange and back up — CardVault looks after every card, the native Apple way.</span></p>
-    </div>
-    <div class="feat-grid">
-      <div class="feat">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 10h.01M15 10h.01M9 14h.01M15 14h.01M10 21v-3h4v3"/></svg></div>
-        <h3><span>Grouped by company</span></h3>
-        <p><span>Sort by company and cards from the same company sit together, with branches merged as you like. Fill in a company's legal name and tax ID from Taiwan's public registry. Tags, favorites and archive are all there too.</span></p>
-      </div>
-      <div class="feat">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
-        <h3><span>Find anyone from Search</span></h3>
-        <p><span>Find anyone straight from iPhone system search (Spotlight), without opening the app. Browse as a list or a Wallet-style card wall.</span></p>
-      </div>
-      <div class="feat">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 17h4v4h-4"/></svg></div>
-        <h3><span>My Card · QR exchange</span></h3>
-        <p><span>Create your own digital card and show its QR code — anyone can scan it with their phone camera to add you to their contacts, no app needed.</span></p>
-      </div>
-      <div class="feat">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="1.5"/><circle cx="17.5" cy="10.5" r="1.5"/><circle cx="8.5" cy="7.5" r="1.5"/><circle cx="6.5" cy="12.5" r="1.5"/><path d="M12 2a10 10 0 0 0 0 20c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.4A5.6 5.6 0 0 0 22 9.8C22 5.5 17.5 2 12 2z"/></svg></div>
-        <h3><span>Card styles, all free</span></h3>
-        <p><span>Classic, Gradient, Pattern and Glass styles, plus your own font, colors, photo and layout. Turn it into a social-ready image with adjustable background and ratio.</span></p>
-      </div>
-      <div class="feat">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 17.5A4.5 4.5 0 0 0 18 9h-1.3A7 7 0 1 0 5 15.7"/><path d="M12 12v9M8.5 17.5 12 21l3.5-3.5"/></svg></div>
-        <h3><span>iCloud sync · No account</span></h3>
-        <p><span>Optional iCloud sync keeps cards only in your own private iCloud, synced across your iPhone, iPad and Mac — with sync status always visible in Settings.</span></p>
-      </div>
-      <div class="feat">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5M12 15V3"/></svg></div>
-        <h3><span>Contacts &amp; export</span></h3>
-        <p><span>Add a card to iPhone Contacts — only the one you choose. Export a complete vCard / CSV backup anytime, and import it back.</span></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ MAC ============ -->
-<section id="mac">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="eyebrow">Now on Mac</div>
-      <h2 class="sec-title"><span>Tidy up on the big screen.</span></h2>
-      <p class="sec-sub"><span>One app for iPhone, iPad and Mac. Turn on iCloud Sync and every device has the same cards — and a one-time Pro purchase works on all of them.</span></p>
-    </div>
-    <figure class="mac-shot">
-      
-      <img src="../img/mac-en.webp" alt="CardVault on Mac: sidebar, card wall and card details side by side" width="1600" height="1113" loading="lazy">
-    </figure>
-    <div class="feat-grid mac-feats">
-      <div class="feat">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M15 4v16"/></svg></div>
-        <h3><span>Three columns · Table view</span></h3>
-        <p><span>Sidebar, cards and details at a glance. Sort the table by any column, and select several cards to edit them all at once.</span></p>
-      </div>
-      <div class="feat">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 17.5h2"/></svg></div>
-        <h3><span>Scan with your iPhone</span></h3>
-        <p><span>With Continuity Camera, take a photo or scan with your iPhone and the card lands on your Mac. Or just drag a card photo or PDF into the window.</span></p>
-      </div>
-      <div class="feat">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 15h10"/></svg></div>
-        <h3><span>Made for Mac</span></h3>
-        <p><span>Undo with ⌘Z, Quick Look with the Space bar, and drag a card out of the window to get a vCard. Not a stretched iPad app.</span></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ SCREENSHOTS ============ -->
-<section id="screens">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="eyebrow">Screenshots</div>
-      <h2 class="sec-title"><span>Native design, light or dark.</span></h2>
-    </div>
-    <div class="shots" tabindex="0" aria-label="Screenshots">
-      
-      
-      
-      
-      
-      
-      
-      <figure><img src="../img/shot-en-1.webp" alt="All your cards, at a glance" width="560" height="1217" loading="lazy"></figure>
-      <figure><img src="../img/shot-en-2.webp" alt="Snap a card, details fill in" width="560" height="1217" loading="lazy"></figure>
-      <figure><img src="../img/shot-en-3.webp" alt="Grouped by company" width="560" height="1217" loading="lazy"></figure>
-      <figure><img src="../img/shot-en-4.webp" alt="Everything on one card" width="560" height="1217" loading="lazy"></figure>
-      <figure><img src="../img/shot-en-5.webp" alt="Your card, one scan away" width="560" height="1217" loading="lazy"></figure>
-      <figure><img src="../img/shot-en-6.webp" alt="Make the card yours" width="560" height="1217" loading="lazy"></figure>
-      <figure><img src="../img/shot-en-7.webp" alt="Now on Mac, too" width="560" height="1217" loading="lazy"></figure>
-    </div>
-    <p class="shots-hint"><span>← Swipe for more →</span></p>
-  </div>
-</section>
-
-<!-- ============ PRICING ============ -->
-<section id="pricing">
-  <div class="wrap">
-    <div class="sec-head" style="text-align:center;margin:0 auto 40px;">
-      <div class="eyebrow">Pricing</div>
-      <h2 class="sec-title"><span>Start free. Pay once, if ever.</span></h2>
-      <p class="sec-sub" style="margin:0 auto;"><span>Every feature is in the free plan. When you pass 15 cards, a one-time Pro purchase unlocks unlimited — no subscription.</span></p>
-    </div>
-    <div class="price-grid">
-      <div class="plan free">
-        <div class="pname">Free</div>
-        <div class="price"><b>NT$0</b></div>
-        <p class="psub"><span>Download and go, no account</span></p>
-        <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Up to 15 cards</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Scanning, offline recognition, on-device AI</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>My Card and every card style</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>iCloud sync across iPhone, iPad &amp; Mac, backup import &amp; export</span></li>
-        </ul>
-        <a class="cta" href="https://apps.apple.com/app/id6790775244" data-appstore><span>Download free</span></a>
-      </div>
-      <div class="plan pro">
-        <span class="tag">Pro</span>
-        <div class="pname">CardVault Pro</div>
-        <div class="price"><b>NT$150</b><span class="per">one-time</span></div>
-        <p class="psub"><span>About US$5 · Pay once, yours forever</span></p>
-        <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Unlimited cards</strong> — keep as many as you like</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Everything in Free</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Not a subscription — no monthly charges</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Works on iPhone, iPad and Mac — restore on a new device</span></li>
-        </ul>
-        <a class="cta" href="https://apps.apple.com/app/id6790775244" data-appstore><span>Get the app</span></a>
-      </div>
-    </div>
-    <p class="price-note"><span>Purchases are handled by the App Store and tied to your Apple ID — no separate account. Past 15 cards, your existing cards stay readable and exportable; Pro is only needed to add more.</span></p>
-  </div>
-</section>
-
-<!-- ============ PRIVACY STRIP ============ -->
-<section>
-  <div class="wrap">
-    <div class="privacy-strip">
-      <div class="eyebrow">Privacy first</div>
-      <h2><span>Your network stays yours.</span></h2>
-      <p>
-         <span>CardVault needs no account, and your cards are never uploaded to the developer's servers. They live only on your device — and in your own private iCloud, if you turn sync on. See the <a href="privacy/">Privacy Policy</a>.</span></p>
-      <div class="privacy-points">
-        <div class="pp">
-          <b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 17.5h2"/></svg><span>All on-device</span></b>
-          <span>Scanning, text recognition and AI all run on your device — even in Airplane Mode.</span>
-        </div>
-        <div class="pp">
-          <b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"/></svg><span>No account required</span></b>
-          <span>No name, email or personal data collected. Just open and scan.</span>
-        </div>
-        <div class="pp">
-          <b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.4-3 8.4-7 9.5-4-1.1-7-5.1-7-9.5V6l7-3z"/><path d="M9.2 12.2l2 2 3.6-4"/></svg><span>No tracking, no ads</span></b>
-          <span>No third-party tracking, analytics or ads. The developer can't see your cards. Anonymous usage stats are shared only if you agree.</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FAQ ============ -->
-<section id="faq">
-  <div class="wrap faq-wrap">
-    <div class="sec-head" style="text-align:center;margin:0 auto 36px;">
-      
-      <h2 class="sec-title">Questions</h2>
-    </div>
-    <div class="faq">
-      <details class="qa" open>
-        <summary><span><span>Does scanning need an internet connection?</span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></summary>
-        <div class="ans"><span>No. Text recognition and field detection run entirely offline on your device — even in Airplane Mode. On devices that support Apple Intelligence, on-device AI identifies names, companies and titles; it doesn't go online either, and your data never leaves your phone.</span></div>
+<section class="sec in" id="features">
+  <h2><span>Features</span></h2>
+  <div class="wall">
+      <details class="c a" name="wall" open>
+        <summary><h3><span>Built for Taiwanese cards</span></h3><span class="tag"><span>Extensions, LINE ID, tax ID</span></span></summary>
+        <div class="body"><p><span>Names in Chinese and English, phone extensions, LINE IDs and Taiwan tax IDs each go into their own field. Front and back are saved together, and every field can be edited.</span></p><div class="pic scan"><img class="paper" src="../img/paper-en.webp" alt="Paper business card: Evan Chou, Investment Manager, Velorin Capital" width="1100" height="629"><img class="fld" src="../img/fields-en.webp" alt="Recognized fields: name, company and title" width="900" height="347"></div></div>
       </details>
-      <details class="qa">
-        <summary><span><span>Do I need an account?</span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></summary>
-        <div class="ans"><span>No. There's no account and no email to fill in — just download and scan. To sync across your iPhone, iPad and Mac, turn on iCloud sync; it uses your own Apple ID.</span></div>
+      <details class="c wine" name="wall">
+        <summary><h3><span>Search</span></h3><span class="tag"><span>Name, company, phone</span></span></summary>
+        <div class="body"><p><span>Type part of a name or company to find someone. The iPhone system search finds them too, without opening the app.</span></p><div class="pic tall"><img src="../img/detail-en.webp" alt="Card details with phone, email, website and company registration" width="760" height="1385" loading="lazy"></div></div>
       </details>
-      <details class="qa">
-        <summary><span><span>Where is my card data stored?</span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></summary>
-        <div class="ans"><span>On your device only, by default. With iCloud sync on, a copy is kept in your own private iCloud — still not a developer server, and the developer can't read it. See the <a href="privacy/">Privacy Policy</a>.</span></div>
+      <details class="c d" name="wall">
+        <summary><h3><span>Company groups</span></h3><span class="tag"><span>Branches can be merged</span></span></summary>
+        <div class="body"><p><span>A head office and its branches can be merged into one company. For companies in Taiwan, the legal name and tax ID can be filled in from the government's public registry.</span></p><div class="pic"><img src="../img/registry-en.webp" alt="Company registration: legal name and tax ID" width="900" height="430" loading="lazy"></div></div>
       </details>
-      <details class="qa">
-        <summary><span><span>Is CardVault free? Is Pro a subscription?</span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></summary>
-        <div class="ans"><span>It's free to download with every feature included, for up to 15 cards. To keep more, Pro is a one-time purchase (NT$150, about US$5) that unlocks unlimited cards — not a subscription. See <a href="#pricing">Pricing</a> above.</span></div>
+      <details class="c e" name="wall">
+        <summary><h3><span>Share your card</span></h3><span class="tag"><span>My Card QR code</span></span></summary>
+        <div class="body"><p><span>Show the QR code in My Card. The other person scans it with their phone camera and adds you to their contacts, with no need to install CardVault. Colors, styles and fonts are yours to choose.</span></p><div class="pic tall"><img src="../img/mycard-en.webp" alt="My Card with its QR code" width="760" height="975" loading="lazy"></div></div>
       </details>
-      <details class="qa">
-        <summary><span><span>Is there a Mac version? Do I pay again?</span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></summary>
-        <div class="ans"><span>Yes. Get it from the Mac App Store (macOS 14 or later). You don't pay again: Pro works on iPhone, iPad and Mac with the same Apple ID. Turn on iCloud Sync and your cards are the same on every device.</span></div>
+      <details class="c f" name="wall">
+        <summary><h3><span>Export and backup</span></h3><span class="tag"><span>vCard, CSV</span></span></summary>
+        <div class="body"><p><span>Export every card as vCard or CSV, and import them again later. A single card can be added straight to iPhone Contacts.</span></p><div class="pic"><div class="files" aria-hidden="true"><span>vCard</span><span>CSV</span></div></div></div>
       </details>
-    </div>
-    <p class="faq-more"><a href="support/"><span>All questions &amp; support →</span></a></p>
   </div>
 </section>
 
-<!-- ============ FINAL CTA ============ -->
-<section class="final-cta" id="get">
-  <div class="wrap">
-    <h2><span>Put that stack of cards in your pocket.</span></h2>
-    <p><span>Free to download, no account needed. Start with a single card.</span></p>
-    <div class="hero-cta">
-      <a class="appstore" href="https://apps.apple.com/app/id6790775244" data-appstore>
-        <svg class="apple" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-        <span class="lbl"><small>Download on the</small><b>App Store</b></span>
-      </a>
+<section class="in" id="mac">
+  <div class="mac">
+    <div>
+      <h2><span>Organize cards on your Mac</span></h2>
+      <p><span>Sort the table by any field and edit several cards at once. Drag in card photos or PDFs, or scan with your iPhone and save straight to the Mac.</span></p>
+      <p><span>With iCloud sync on, your iPhone, iPad and Mac show the same cards.</span></p>
+    </div>
+    <div class="shot"><img src="../img/mac-en.webp" alt="CardVault for Mac, with tags and the card wall on the left and card details on the right" width="1600" height="1113" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="sec" id="pricing">
+  <div class="in two">
+    <h2><span>15 cards for free</span></h2>
+    <div class="txt">
+      <p><span>The free version has every feature, including scanning, sync, export and all card styles. Only the number of cards is limited.</span></p>
+      <p><span>A one-time payment of NT$150 (about US$5) unlocks unlimited cards, with no subscription. It covers iPhone, iPad and Mac on the same Apple ID. Without it, the cards you already saved can still be viewed and exported.</span></p>
     </div>
   </div>
 </section>
 
-<!-- ============ FOOTER ============ -->
+<section class="priv sec">
+  <div class="in two">
+    <h2><span>Your cards stay with you</span></h2>
+    <div class="txt">
+      <p><span>Cards are stored on your own device. With iCloud sync on, a copy is kept in your private iCloud, which the developer can’t read.</span></p>
+      <p><span>CardVault is made by one independent developer, with no account, no ads and no third-party tracking. Anonymous usage statistics are sent only if you agree.</span></p>
+      <p><a href="privacy/"><span>Privacy Policy</span></a></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec in" id="faq">
+  <div class="two">
+    <h2><span>Questions</span></h2>
+    <div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary><span>Does scanning need an internet connection?</span></summary>
+          <div class="ans"><span>No. Text recognition and field detection run on your device, even in Airplane Mode. On devices that support Apple Intelligence, on-device AI identifies names, companies and titles, also without going online.</span></div>
+        </details>
+        <details class="qa">
+          <summary><span>Do I need an account?</span></summary>
+          <div class="ans"><span>No. You can scan as soon as you download it. Syncing across iPhone, iPad and Mac uses your own iCloud.</span></div>
+        </details>
+        <details class="qa">
+          <summary><span>Where is my card data stored?</span></summary>
+          <div class="ans"><span>On your device only, by default. With iCloud sync on, a copy is kept in your private iCloud, which the developer can't read. See the <a href="privacy/">Privacy Policy</a>.</span></div>
+        </details>
+        <details class="qa">
+          <summary><span>Is CardVault free? Is Pro a subscription?</span></summary>
+          <div class="ans"><span>It's free to download with every feature included, for up to 15 cards. Pro is a one-time purchase (NT$150, about US$5) for unlimited cards, not a subscription.</span></div>
+        </details>
+        <details class="qa">
+          <summary><span>Is there a Mac version? Do I pay again?</span></summary>
+          <div class="ans"><span>Yes. Get it from the Mac App Store (macOS 14 or later). Pro works on iPhone, iPad and Mac with the same Apple ID, so you don't pay again.</span></div>
+        </details>
+      </div>
+      <p class="more"><a href="support/"><span>More questions and support</span></a></p>
+    </div>
+  </div>
+</section>
 </main>
 
-<footer class="site">
-  <div class="wrap foot">
-    <a href="#top" class="logo"><img src="../icon.png" alt=""><span class="app-name">CardVault</span></a>
-    <div class="foot-links">
-      <a href="#features"><span>Features</span></a>
-      <a href="#pricing"><span>Pricing</span></a>
+<footer class="end">
+  <div class="in">
+    <div class="row"><h2><span>Get started with CardVault</span></h2><a class="get" href="https://apps.apple.com/app/id6790775244"><svg viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span>Download on the App Store</span></a></div>
+    <nav>
       <a href="changelog/"><span>Changelog</span></a>
       <a href="support/"><span>Support</span></a>
       <a href="privacy/"><span>Privacy</span></a>
       <a href="mailto:abelhu.tw@gmail.com"><span>Contact</span></a>
-      
       <a class="lang" data-set-lang="zh" hreflang="zh-Hant" href="../">中文</a>
-    </div>
-    <div class="foot-copy">© 2026 XUAN-CHEN HU · <span>CardVault</span></div>
+      <span class="copy">© 2026 XUAN-CHEN HU · <span>People and companies shown are fictional</span></span>
+    </nav>
   </div>
 </footer>
 
