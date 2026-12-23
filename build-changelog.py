@@ -97,7 +97,8 @@ def render(releases):
     return "\n".join(sidebar), "\n".join(articles)
 
 
-BODY = """<div class="wrap cl-head">
+BODY = """<main>
+<div class="wrap cl-head">
   <div class="eyebrow" data-lang-zh>更新紀錄</div><div class="eyebrow" data-lang-en>Changelog</div>
   <h1><span data-lang-zh>每個版本，做了什麼。</span><span data-lang-en>What changed, version by version.</span></h1>
   <p><span data-lang-zh>名片夾 CardVault 的更新內容。</span><span data-lang-en>Everything new in CardVault.</span></p>
@@ -107,10 +108,11 @@ BODY = """<div class="wrap cl-head">
   <aside class="cl-side">
 __SIDEBAR__
   </aside>
-  <main class="cl-main">
+  <div class="cl-main">
 __ARTICLES__
-  </main>
+  </div>
 </div>
+</main>
 
 """
 
@@ -127,7 +129,7 @@ def main():
 
     with open(CHROME, encoding="utf-8") as f:
         chrome = f.read()
-    start = chrome.index('<div class="wrap doc-head">')
+    start = chrome.index('<main>')
     end = chrome.index('<footer class="site">')
     page = chrome[:start] + BODY.replace("__SIDEBAR__", sidebar).replace("__ARTICLES__", articles) + chrome[end:]
     # 品牌名沿用 privacy 頁的 <title>（由 sync-branding.sh 維護）

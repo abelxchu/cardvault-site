@@ -9,9 +9,7 @@
 <meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="apple-touch-icon" href="icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/inter-v21-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -63,11 +61,12 @@
 
 <!-- ============ HERO ============ -->
 <a id="top"></a>
-<main class="hero wrap">
+<main>
+<div class="hero wrap">
   <div class="hero-grid">
     <div class="hero-copy">
-      <span class="badge"><span class="dot"></span><span data-lang-zh>名片掃描 · 離線辨識</span><span data-lang-en>Business card scanner · Works offline</span></span>
       <h1 class="hero-title">
+        <span class="badge"><span class="dot"></span><span data-lang-zh>名片掃描、管理 App · 離線辨識</span><span data-lang-en>Business card scanner app · Works offline</span></span>
         <span data-lang-zh>拍一張，<br>名片就<br><em>數位化。</em></span>
         <span data-lang-en>Snap a card.<br>It's instantly<br><em>digital.</em></span>
       </h1>
@@ -94,7 +93,7 @@
       <img class="phone-mockup" data-lang-en src="img/hero-en.webp" alt="CardVault's card wall: cards colored by company, stacked Wallet-style" width="600" height="1224">
     </div>
   </div>
-</main>
+</div>
 
 <!-- ============ BIG FEATURE: scan ============ -->
 <section id="scan">
@@ -102,7 +101,7 @@
     <div class="feature-big">
       <div>
         <div class="eyebrow" data-lang-zh>掃描建檔</div><div class="eyebrow" data-lang-en>Scan &amp; file</div>
-        <h3><span data-lang-zh>對準名片，剩下的交給它。</span><span data-lang-en>Point at a card. It handles the rest.</span></h3>
+        <h2><span data-lang-zh>對準名片，剩下的交給它。</span><span data-lang-en>Point at a card. It handles the rest.</span></h2>
         <p><span data-lang-zh>自動偵測邊框、校正透視，正反面一次保存。文字辨識在你的裝置上完成；在支援 Apple Intelligence 的裝置上，還會用裝置端 AI 判斷姓名、公司與職稱，辨識更準確。</span>
            <span data-lang-en>Edges are detected and perspective corrected, front and back saved together. Text recognition runs on your device — and on devices that support Apple Intelligence, on-device AI picks out names, companies and titles even more accurately.</span></p>
         <div class="steps">
@@ -345,6 +344,8 @@
 </section>
 
 <!-- ============ FOOTER ============ -->
+</main>
+
 <footer class="site">
   <div class="wrap foot">
     <a href="#top" class="logo"><img src="icon.png" alt=""><span class="app-name" data-lang-zh>名片夾 CardVault</span><span class="app-name" data-lang-en>CardVault</span></a>

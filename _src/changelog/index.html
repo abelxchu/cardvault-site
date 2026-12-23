@@ -9,9 +9,7 @@
 <meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../icon.png" type="image/png">
 <link rel="apple-touch-icon" href="../icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" href="../assets/inter-v21-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
@@ -58,6 +56,7 @@
   </div>
 </div>
 
+<main>
 <div class="wrap cl-head">
   <div class="eyebrow" data-lang-zh>更新紀錄</div><div class="eyebrow" data-lang-en>Changelog</div>
   <h1><span data-lang-zh>每個版本，做了什麼。</span><span data-lang-en>What changed, version by version.</span></h1>
@@ -76,7 +75,7 @@
     <a href="#v-1-1"><b>1.1</b><span><span data-lang-zh>2026 年 9 月</span><span data-lang-en>September 2026</span></span></a>
     <a href="#v-1-0"><b>1.0</b><span><span data-lang-zh>2026 年 7 月</span><span data-lang-en>July 2026</span></span></a>
   </aside>
-  <main class="cl-main">
+  <div class="cl-main">
     <article class="rel" id="v-1-2-1">
       <div class="rel-head"><h2>1.2.1</h2><span class="rel-date"><span data-lang-zh>2026 年 12 月</span><span data-lang-en>December 2026</span></span></div>
       <p class="rel-sum"><span data-lang-zh>「我的名片」可以放到鎖定畫面、控制中心和 Apple 錢包；Mac 版可以釘選名片、排序更有彈性。</span><span data-lang-en>Keep My Card on your Lock Screen, in Control Center, and in Apple Wallet, plus pinning and more sorting options on Mac.</span></p>
@@ -169,8 +168,9 @@
         <li><span data-lang-zh>選用的 iCloud 同步；繁體中文、英文、日文介面</span><span data-lang-en>Optional iCloud sync; Traditional Chinese, English and Japanese interface</span></li>
       </ul>
     </article>
-  </main>
+  </div>
 </div>
+</main>
 
 <footer class="site">
   <div class="wrap foot">

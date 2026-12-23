@@ -25,7 +25,7 @@ VOID = {"img", "br", "hr", "input", "meta", "link", "source", "path", "circle", 
 PAGES = {
     "": {
         "zh": "名片夾（CardVault）是 iPhone、iPad、Mac 的名片掃描與管理 App：拍一張就自動辨識姓名、公司、職稱、電話。離線辨識、免帳號、名片不上傳，Pro 一次買斷、不用訂閱。",
-        "en": "CardVault scans business cards on iPhone, iPad and Mac. Names, companies, titles and phone numbers are recognized on your device — offline, no account, no upload, no subscription.",
+        "en": "Scan business cards on iPhone, iPad and Mac. Names, companies and phone numbers are recognized on your device — offline, no account, no subscription.",
     },
     "privacy/": {"zh": None, "en": "CardVault privacy policy: your cards stay on your device. No account, no card uploads, no tracking — recognition runs entirely on-device."},
     "support/": {"zh": None, "en": "CardVault support: scanning and recognition, Apple Intelligence, iCloud sync, backups and Pro purchases — common questions and how to get in touch."},
@@ -160,6 +160,10 @@ def build(path, lang):
     page = re.sub(r"<title>[^<]*</title>", lambda _: f"<title>{html.escape(title, quote=False)}</title>", page, count=1)
     page = re.sub(r'<meta name="description" content="[^"]*">',
                   lambda _: f'<meta name="description" content="{html.escape(desc, quote=True)}">\n' + head_tags(path, lang, title, desc, page), page, count=1)
+
+    if lang == "zh":  # 只給螢幕報讀聽的標籤（畫面上看不到），原始檔寫英文
+        for a, b in (("Menu", "選單"), ("Close", "關閉")):
+            page = page.replace(f'aria-label="{a}"', f'aria-label="{b}"')
 
     # 語言切換：連到另一種語言的同一頁
     up = "../" * path.count("/")

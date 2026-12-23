@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CardVault — Offline business card scanner for iPhone, iPad &amp; Mac</title>
-<meta name="description" content="CardVault scans business cards on iPhone, iPad and Mac. Names, companies, titles and phone numbers are recognized on your device — offline, no account, no upload, no subscription.">
+<meta name="description" content="Scan business cards on iPhone, iPad and Mac. Names, companies and phone numbers are recognized on your device — offline, no account, no subscription.">
 <link rel="canonical" href="https://cardvault-site.pages.dev/en/">
 <link rel="alternate" hreflang="zh-Hant" href="https://cardvault-site.pages.dev/">
 <link rel="alternate" hreflang="en" href="https://cardvault-site.pages.dev/en/">
@@ -14,20 +14,18 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://cardvault-site.pages.dev/en/">
 <meta property="og:title" content="CardVault — Offline business card scanner for iPhone, iPad &amp; Mac">
-<meta property="og:description" content="CardVault scans business cards on iPhone, iPad and Mac. Names, companies, titles and phone numbers are recognized on your device — offline, no account, no upload, no subscription.">
+<meta property="og:description" content="Scan business cards on iPhone, iPad and Mac. Names, companies and phone numbers are recognized on your device — offline, no account, no subscription.">
 <meta property="og:image" content="https://cardvault-site.pages.dev/img/og-en.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "CardVault", "alternateName": ["CardVault: Business Card Scan"], "description": "CardVault scans business cards on iPhone, iPad and Mac. Names, companies, titles and phone numbers are recognized on your device — offline, no account, no upload, no subscription.", "url": "https://cardvault-site.pages.dev/en/", "image": "https://cardvault-site.pages.dev/icon.png", "applicationCategory": "BusinessApplication", "operatingSystem": "iOS 17, iPadOS 17, macOS 14", "downloadUrl": "https://apps.apple.com/app/id6790775244", "installUrl": "https://apps.apple.com/app/id6790775244", "sameAs": ["https://apps.apple.com/app/id6790775244"], "inLanguage": ["zh-Hant", "en", "ja"], "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "TWD"}, {"@type": "Offer", "name": "CardVault Pro", "price": "150", "priceCurrency": "TWD"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "CardVault", "alternateName": ["CardVault: Business Card Scan"], "description": "Scan business cards on iPhone, iPad and Mac. Names, companies and phone numbers are recognized on your device — offline, no account, no subscription.", "url": "https://cardvault-site.pages.dev/en/", "image": "https://cardvault-site.pages.dev/icon.png", "applicationCategory": "BusinessApplication", "operatingSystem": "iOS 17, iPadOS 17, macOS 14", "downloadUrl": "https://apps.apple.com/app/id6790775244", "installUrl": "https://apps.apple.com/app/id6790775244", "sameAs": ["https://apps.apple.com/app/id6790775244"], "inLanguage": ["zh-Hant", "en", "ja"], "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "TWD"}, {"@type": "Offer", "name": "CardVault Pro", "price": "150", "priceCurrency": "TWD"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does scanning need an internet connection?", "acceptedAnswer": {"@type": "Answer", "text": "No. Text recognition and field detection run entirely offline on your device — even in Airplane Mode. On devices that support Apple Intelligence, on-device AI identifies names, companies and titles; it doesn't go online either, and your data never leaves your phone."}}, {"@type": "Question", "name": "Do I need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. There's no account and no email to fill in — just download and scan. To sync across your iPhone, iPad and Mac, turn on iCloud sync; it uses your own Apple ID."}}, {"@type": "Question", "name": "Where is my card data stored?", "acceptedAnswer": {"@type": "Answer", "text": "On your device only, by default. With iCloud sync on, a copy is kept in your own private iCloud — still not a developer server, and the developer can't read it. See the Privacy Policy."}}, {"@type": "Question", "name": "Is CardVault free? Is Pro a subscription?", "acceptedAnswer": {"@type": "Answer", "text": "It's free to download with every feature included, for up to 15 cards. To keep more, Pro is a one-time purchase (NT$150, about US$5) that unlocks unlimited cards — not a subscription. See Pricing above."}}, {"@type": "Question", "name": "Is there a Mac version? Do I pay again?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Get it from the Mac App Store (macOS 14 or later). You don't pay again: Pro works on iPhone, iPad and Mac with the same Apple ID. Turn on iCloud Sync and your cards are the same on every device."}}]}</script>
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../icon.png" type="image/png">
 <link rel="apple-touch-icon" href="../icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" href="../assets/inter-v21-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
@@ -79,11 +77,12 @@
 
 <!-- ============ HERO ============ -->
 <a id="top"></a>
-<main class="hero wrap">
+<main>
+<div class="hero wrap">
   <div class="hero-grid">
     <div class="hero-copy">
-      <span class="badge"><span class="dot"></span><span>Business card scanner · Works offline</span></span>
       <h1 class="hero-title">
+        <span class="badge"><span class="dot"></span><span>Business card scanner app · Works offline</span></span>
         
         <span>Snap a card.<br>It's instantly<br><em>digital.</em></span>
       </h1>
@@ -110,7 +109,7 @@
       <img class="phone-mockup" src="../img/hero-en.webp" alt="CardVault's card wall: cards colored by company, stacked Wallet-style" width="600" height="1224">
     </div>
   </div>
-</main>
+</div>
 
 <!-- ============ BIG FEATURE: scan ============ -->
 <section id="scan">
@@ -118,7 +117,7 @@
     <div class="feature-big">
       <div>
         <div class="eyebrow">Scan &amp; file</div>
-        <h3><span>Point at a card. It handles the rest.</span></h3>
+        <h2><span>Point at a card. It handles the rest.</span></h2>
         <p>
            <span>Edges are detected and perspective corrected, front and back saved together. Text recognition runs on your device — and on devices that support Apple Intelligence, on-device AI picks out names, companies and titles even more accurately.</span></p>
         <div class="steps">
@@ -361,6 +360,8 @@
 </section>
 
 <!-- ============ FOOTER ============ -->
+</main>
+
 <footer class="site">
   <div class="wrap foot">
     <a href="#top" class="logo"><img src="../icon.png" alt=""><span class="app-name">CardVault</span></a>
