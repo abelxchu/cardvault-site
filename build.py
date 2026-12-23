@@ -139,6 +139,8 @@ def head_tags(path, lang, title, desc, page):
         '<meta property="og:image:height" content="630">',
         '<meta name="twitter:card" content="summary_large_image">',
     ]
+    if path == "" and lang == "zh":  # Google Search Console 擁有權驗證，拿掉就會失效
+        tags.append('<meta name="google-site-verification" content="KJQFpKAH4mxOaQsmFEOWBfuGCBeICUiyZbMmYFCYiHk">')
     s = structured(path, lang, page, desc)
     return "\n".join(tags + ([s] if s else []))
 
