@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://cardvault-site.pages.dev/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cardvault-site.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cardvault-site.pages.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cardvault-site.pages.dev/en/"/>
+  </url>
+  <url>
+    <loc>https://cardvault-site.pages.dev/en/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cardvault-site.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cardvault-site.pages.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cardvault-site.pages.dev/en/"/>
+  </url>
+  <url>
+    <loc>https://cardvault-site.pages.dev/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cardvault-site.pages.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cardvault-site.pages.dev/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cardvault-site.pages.dev/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://cardvault-site.pages.dev/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cardvault-site.pages.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cardvault-site.pages.dev/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cardvault-site.pages.dev/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://cardvault-site.pages.dev/support/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cardvault-site.pages.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cardvault-site.pages.dev/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cardvault-site.pages.dev/en/support/"/>
+  </url>
+  <url>
+    <loc>https://cardvault-site.pages.dev/en/support/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cardvault-site.pages.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cardvault-site.pages.dev/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cardvault-site.pages.dev/en/support/"/>
+  </url>
+  <url>
+    <loc>https://cardvault-site.pages.dev/changelog/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cardvault-site.pages.dev/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cardvault-site.pages.dev/en/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cardvault-site.pages.dev/en/changelog/"/>
+  </url>
+  <url>
+    <loc>https://cardvault-site.pages.dev/en/changelog/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cardvault-site.pages.dev/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cardvault-site.pages.dev/en/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cardvault-site.pages.dev/en/changelog/"/>
+  </url>
+</urlset>

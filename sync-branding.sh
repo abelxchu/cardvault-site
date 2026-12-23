@@ -4,12 +4,12 @@
 #   - App 名稱:中文用「CFBundleDisplayName + 專案名」(例:名片夾 CardVault);
 #               英文只用專案名(例:CardVault),與 App Store 英文名一致
 #     改寫的地方:各頁 span.app-name(data-lang-zh / data-lang-en)、<title> 與 data-title-en 的「· 」後面
-#   - 最後重新產生更新紀錄頁(它的頁首頁尾與品牌名取自 privacy/index.html)
+#   - 最後重新產生更新紀錄頁(它的頁首頁尾與品牌名取自 _src/privacy/index.html),並用 build.py 拆成中英兩套
 #
 # App 換 icon 或改名後,三步驟更新網站:
 #   1. bash sync-branding.sh
 #   2. git add -A && git commit -m "更新品牌資訊"
-#   3. git push        ← Cloudflare Pages 約 1 分鐘內自動部署
+#   3. bash deploy.sh   ← push 不會自動部署
 set -euo pipefail
 cd "$(dirname "$0")"
 
@@ -44,6 +44,6 @@ s = re.sub(r'(data-title-en=")[^"—·]*( — [^"]*")', lambda m: m.group(1) + e
 open(page, "w", encoding="utf-8").write(s)
 print(f"已同步 {page}:「{zh}」/「{en}」")
 PY
-done < <(find . -name "*.html" -not -path "./changelog/*")
+done < <(find _src -name "*.html" -not -path "_src/changelog/*")
 
-python3 build-changelog.py
+python3 build.py

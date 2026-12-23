@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="zh-Hant" data-title-en="CardVault — Offline business card scanner for iPhone, iPad &amp; Mac">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>名片夾 CardVault — 名片掃描、管理 App，離線辨識不上傳</title>
+<meta name="description" content="名片夾（CardVault）：拍一張，名片就數位化。姓名、公司、職稱、電話自動辨識，全程在你的裝置上完成——免帳號、不上傳、飛航模式也能用。">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site" id="siteHeader">
+  <div class="wrap nav">
+    <a href="#top" class="logo"><img src="icon.png" alt=""><span class="app-name" data-lang-zh>名片夾 CardVault</span><span class="app-name" data-lang-en>CardVault</span></a>
+    <div class="nav-right">
+      <a class="btn btn-dark btn-getapp" href="https://apps.apple.com/app/id6790775244" data-appstore>
+        <svg class="apple" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+        <span class="txt" data-lang-zh>取得 App</span><span class="txt" data-lang-en>Get the app</span>
+      </a>
+      <button class="btn btn-ghost btn-menu" id="menuBtn" aria-haspopup="true" aria-expanded="false" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <span class="txt" data-lang-zh>選單</span><span class="txt" data-lang-en>Menu</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MENU OVERLAY ============ -->
+<div class="menu-scrim" id="menuScrim"></div>
+<div class="menu-panel" id="menuPanel" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="menu-head">
+    <span data-lang-zh>選單</span><span data-lang-en>Menu</span>
+    <button class="menu-x" id="menuClose" aria-label="Close">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <nav>
+    <a href="#top"><span data-lang-zh>總覽</span><span data-lang-en>Overview</span></a>
+    <a href="#features"><span data-lang-zh>功能</span><span data-lang-en>Features</span></a>
+    <a href="#mac"><span data-lang-zh>Mac 版</span><span data-lang-en>Mac</span></a>
+    <a href="#screens"><span data-lang-zh>畫面一覽</span><span data-lang-en>Screenshots</span></a>
+    <a href="#pricing"><span data-lang-zh>定價</span><span data-lang-en>Pricing</span></a>
+    <a href="changelog/"><span data-lang-zh>更新紀錄</span><span data-lang-en>Changelog</span></a>
+  </nav>
+  <div class="menu-foot">
+    <div class="menu-foot-links">
+      <a href="support/"><span data-lang-zh>支援</span><span data-lang-en>Support</span></a>
+      <a href="privacy/"><span data-lang-zh>隱私權</span><span data-lang-en>Privacy</span></a>
+      <a href="mailto:abelhu.tw@gmail.com"><span data-lang-zh>聯絡我們</span><span data-lang-en>Contact</span></a>
+    </div>
+    <button class="lang" data-lang-zh onclick="setLang('en')">English</button>
+    <button class="lang" data-lang-en onclick="setLang('zh')">中文</button>
+  </div>
+</div>
+
+<!-- ============ HERO ============ -->
+<a id="top"></a>
+<main class="hero wrap">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <span class="badge"><span class="dot"></span><span data-lang-zh>名片掃描 · 離線辨識</span><span data-lang-en>Business card scanner · Works offline</span></span>
+      <h1 class="hero-title">
+        <span data-lang-zh>拍一張，<br>名片就<br><em>數位化。</em></span>
+        <span data-lang-en>Snap a card.<br>It's instantly<br><em>digital.</em></span>
+      </h1>
+      <p class="hero-sub">
+        <span data-lang-zh>把桌上那疊名片，變成乾淨、可搜尋的通訊錄。姓名、公司、職稱、電話自動辨識歸檔，全程在你的裝置上完成——免帳號、不上傳，飛航模式也能用。</span>
+        <span data-lang-en>Turn the stack of cards on your desk into a clean, searchable address book. Names, companies, titles and phone numbers are recognized and filed automatically — all on your device. No account, no upload, works in Airplane Mode.</span>
+      </p>
+      <div class="hero-cta">
+        <a class="appstore" href="https://apps.apple.com/app/id6790775244" data-appstore>
+          <svg class="apple" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+          <span class="lbl"><small data-lang-zh>下載</small><small data-lang-en>Download on the</small><b>App Store</b></span>
+        </a>
+        <span class="cta-note"><span data-lang-zh>免費下載 · 無需註冊帳號 · iPhone、iPad 與 Mac</span><span data-lang-en>Free download · No account · iPhone, iPad &amp; Mac</span></span>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="blob"></div>
+      <div class="float-chip">
+        <div class="k"><span data-lang-zh>辨識需要網路嗎？</span><span data-lang-en>Needs internet?</span></div>
+        <div class="v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-lang-zh>完全不用</span><span data-lang-en>Not at all</span></div>
+      </div>
+      <img class="phone-mockup" data-lang-zh src="img/hero-zh.webp" alt="名片夾的卡牆畫面：名片依公司配色，疊成 Wallet 風格的卡牆" width="600" height="1224">
+      <img class="phone-mockup" data-lang-en src="img/hero-en.webp" alt="CardVault's card wall: cards colored by company, stacked Wallet-style" width="600" height="1224">
+    </div>
+  </div>
+</main>
+
+<!-- ============ BIG FEATURE: scan ============ -->
+<section id="scan">
+  <div class="wrap">
+    <div class="feature-big">
+      <div>
+        <div class="eyebrow" data-lang-zh>掃描建檔</div><div class="eyebrow" data-lang-en>Scan &amp; file</div>
+        <h3><span data-lang-zh>對準名片，剩下的交給它。</span><span data-lang-en>Point at a card. It handles the rest.</span></h3>
+        <p><span data-lang-zh>自動偵測邊框、校正透視，正反面一次保存。文字辨識在你的裝置上完成；在支援 Apple Intelligence 的裝置上，還會用裝置端 AI 判斷姓名、公司與職稱，辨識更準確。</span>
+           <span data-lang-en>Edges are detected and perspective corrected, front and back saved together. Text recognition runs on your device — and on devices that support Apple Intelligence, on-device AI picks out names, companies and titles even more accurately.</span></p>
+        <div class="steps">
+          <div class="step"><span class="n">1</span><span class="stx"><b data-lang-zh>拍名片</b><b data-lang-en>Scan the card</b><span data-lang-zh>用相機掃描，或從相簿匯入；正反面可一起存</span><span data-lang-en>With the camera or from your photos — front and back together</span></span></div>
+          <div class="step"><span class="n">2</span><span class="stx"><b data-lang-zh>自動辨識欄位</b><b data-lang-en>Fields fill themselves</b><span data-lang-zh>姓名、公司、職稱、電話（含分機）、Email、網址、地址、LINE ID、統編</span><span data-lang-en>Name, company, title, phone (with extension), email, website, address, LINE ID</span></span></div>
+          <div class="step"><span class="n">3</span><span class="stx"><b data-lang-zh>確認後存檔</b><b data-lang-en>Check and save</b><span data-lang-zh>每一欄都能改；也能直接加入 iPhone 聯絡人</span><span data-lang-en>Edit any field, or add it straight to iPhone Contacts</span></span></div>
+        </div>
+      </div>
+      <div class="scan-demo" aria-hidden="true">
+        <div class="paper-card">
+          <i class="corner c1"></i><i class="corner c2"></i><i class="corner c3"></i><i class="corner c4"></i>
+          <div class="co">Example Lab</div>
+          <div><div class="nm">Amy Hsu</div><div class="tt">Product Designer</div></div>
+          <div class="ct">amy.hsu@examplelab.com<br>examplelab.com</div>
+        </div>
+        <div class="scan-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg><span data-lang-zh>裝置上辨識</span><span data-lang-en>Recognized on-device</span></div>
+        <div class="fields">
+          <div class="f"><small data-lang-zh>姓名</small><small data-lang-en>Name</small><span>Amy Hsu</span></div>
+          <div class="f"><small data-lang-zh>公司</small><small data-lang-en>Company</small><span>Example Lab</span></div>
+          <div class="f"><small data-lang-zh>職稱</small><small data-lang-en>Title</small><span>Product Designer</span></div>
+          <div class="f"><small>Email</small><span>amy.hsu@examplelab.com</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURE GRID ============ -->
+<section id="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-lang-zh>功能</div><div class="eyebrow" data-lang-en>Features</div>
+      <h2 class="sec-title"><span data-lang-zh>從一張名片，到整本人脈。</span><span data-lang-en>From one card to your whole network.</span></h2>
+      <p class="sec-sub"><span data-lang-zh>掃描只是開始。整理、搜尋、交換、備份，名片夾用 Apple 原生的方式幫你顧好每一張。</span><span data-lang-en>Scanning is just the start. Organize, search, exchange and back up — CardVault looks after every card, the native Apple way.</span></p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 10h.01M15 10h.01M9 14h.01M15 14h.01M10 21v-3h4v3"/></svg></div>
+        <h3><span data-lang-zh>依公司分組 · 補登記資料</span><span data-lang-en>Grouped by company</span></h3>
+        <p><span data-lang-zh>用公司排序時，同一家公司的名片排在一起，分店可以合併；還能用經濟部公開資料補上登記名稱和統編。標籤、收藏、典藏也都有。</span><span data-lang-en>Sort by company and cards from the same company sit together, with branches merged as you like. Fill in a company's legal name and tax ID from Taiwan's public registry. Tags, favorites and archive are all there too.</span></p>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+        <h3><span data-lang-zh>系統搜尋找得到人</span><span data-lang-en>Find anyone from Search</span></h3>
+        <p><span data-lang-zh>不用打開 App，從 iPhone 的系統搜尋（Spotlight）就能找到任何人。可用清單瀏覽，或 Wallet 風格的名片牆。</span><span data-lang-en>Find anyone straight from iPhone system search (Spotlight), without opening the app. Browse as a list or a Wallet-style card wall.</span></p>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 17h4v4h-4"/></svg></div>
+        <h3><span data-lang-zh>我的名片 · QR 交換</span><span data-lang-en>My Card · QR exchange</span></h3>
+        <p><span data-lang-zh>建立自己的數位名片，出示 QR code，對方用手機相機一掃就把你加進聯絡人，不用裝 App。</span><span data-lang-en>Create your own digital card and show its QR code — anyone can scan it with their phone camera to add you to their contacts, no app needed.</span></p>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="1.5"/><circle cx="17.5" cy="10.5" r="1.5"/><circle cx="8.5" cy="7.5" r="1.5"/><circle cx="6.5" cy="12.5" r="1.5"/><path d="M12 2a10 10 0 0 0 0 20c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.4A5.6 5.6 0 0 0 22 9.8C22 5.5 17.5 2 12 2z"/></svg></div>
+        <h3><span data-lang-zh>卡面樣式全免費</span><span data-lang-en>Card styles, all free</span></h3>
+        <p><span data-lang-zh>經典、漸層、花紋、玻璃四種樣式，字體、配色、大頭照與排版隨你調；一鍵做成社群分享圖，可調背景與比例。</span><span data-lang-en>Classic, Gradient, Pattern and Glass styles, plus your own font, colors, photo and layout. Turn it into a social-ready image with adjustable background and ratio.</span></p>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 17.5A4.5 4.5 0 0 0 18 9h-1.3A7 7 0 1 0 5 15.7"/><path d="M12 12v9M8.5 17.5 12 21l3.5-3.5"/></svg></div>
+        <h3><span data-lang-zh>iCloud 同步 · 無需帳號</span><span data-lang-en>iCloud sync · No account</span></h3>
+        <p><span data-lang-zh>選用的 iCloud 同步，只把名片存到你自己的私人 iCloud，在 iPhone、iPad 與 Mac 之間同步；設定頁隨時看得到同步狀態。</span><span data-lang-en>Optional iCloud sync keeps cards only in your own private iCloud, synced across your iPhone, iPad and Mac — with sync status always visible in Settings.</span></p>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5M12 15V3"/></svg></div>
+        <h3><span data-lang-zh>通訊錄與匯出</span><span data-lang-en>Contacts &amp; export</span></h3>
+        <p><span data-lang-zh>把名片加入 iPhone 聯絡人——只寫入你選的那一張。隨時匯出完整的 vCard／CSV 備份，也能匯回來。</span><span data-lang-en>Add a card to iPhone Contacts — only the one you choose. Export a complete vCard / CSV backup anytime, and import it back.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MAC ============ -->
+<section id="mac">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-lang-zh>Mac 版</div><div class="eyebrow" data-lang-en>Now on Mac</div>
+      <h2 class="sec-title"><span data-lang-zh>在 Mac 上整理，更順手。</span><span data-lang-en>Tidy up on the big screen.</span></h2>
+      <p class="sec-sub"><span data-lang-zh>同一個 App，iPhone、iPad、Mac 都能用。開啟 iCloud 同步，每台裝置都是同一份名片；Pro 一次買斷，三種裝置通用。</span><span data-lang-en>One app for iPhone, iPad and Mac. Turn on iCloud Sync and every device has the same cards — and a one-time Pro purchase works on all of them.</span></p>
+    </div>
+    <figure class="mac-shot">
+      <img data-lang-zh src="img/mac-zh.webp" alt="名片夾 Mac 版：左邊側邊欄、中間卡牆、右邊名片詳情三欄並排" width="1600" height="1113" loading="lazy">
+      <img data-lang-en src="img/mac-en.webp" alt="CardVault on Mac: sidebar, card wall and card details side by side" width="1600" height="1113" loading="lazy">
+    </figure>
+    <div class="feat-grid mac-feats">
+      <div class="feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M15 4v16"/></svg></div>
+        <h3><span data-lang-zh>三欄並排 · 表格檢視</span><span data-lang-en>Three columns · Table view</span></h3>
+        <p><span data-lang-zh>側邊欄、名片、詳情一眼看完。表格可以依任何欄位排序，選取多張名片還能一次批次編輯。</span><span data-lang-en>Sidebar, cards and details at a glance. Sort the table by any column, and select several cards to edit them all at once.</span></p>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 17.5h2"/></svg></div>
+        <h3><span data-lang-zh>用 iPhone 拍進 Mac</span><span data-lang-en>Scan with your iPhone</span></h3>
+        <p><span data-lang-zh>接續互通相機：用 iPhone 拍照或掃描，名片直接存進 Mac。名片照片或 PDF 拖進視窗也可以。</span><span data-lang-en>With Continuity Camera, take a photo or scan with your iPhone and the card lands on your Mac. Or just drag a card photo or PDF into the window.</span></p>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 15h10"/></svg></div>
+        <h3><span data-lang-zh>為 Mac 設計</span><span data-lang-en>Made for Mac</span></h3>
+        <p><span data-lang-zh>⌘Z 還原、空白鍵快速查看，把名片拖出視窗就是一張 vCard。不是放大的 iPad App。</span><span data-lang-en>Undo with ⌘Z, Quick Look with the Space bar, and drag a card out of the window to get a vCard. Not a stretched iPad app.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SCREENSHOTS ============ -->
+<section id="screens">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-lang-zh>畫面一覽</div><div class="eyebrow" data-lang-en>Screenshots</div>
+      <h2 class="sec-title"><span data-lang-zh>原生質感，淺色深色都好看。</span><span data-lang-en>Native design, light or dark.</span></h2>
+    </div>
+    <div class="shots" tabindex="0" aria-label="Screenshots">
+      <figure data-lang-zh><img src="img/shot-zh-1.webp" alt="名片收進來，一眼就找到" width="560" height="1217" loading="lazy"></figure>
+      <figure data-lang-zh><img src="img/shot-zh-2.webp" alt="拍一下，資料自動填好" width="560" height="1217" loading="lazy"></figure>
+      <figure data-lang-zh><img src="img/shot-zh-3.webp" alt="依公司分組，補上登記資料" width="560" height="1217" loading="lazy"></figure>
+      <figure data-lang-zh><img src="img/shot-zh-4.webp" alt="一張名片，資訊全到齊" width="560" height="1217" loading="lazy"></figure>
+      <figure data-lang-zh><img src="img/shot-zh-5.webp" alt="我的名片，掃碼即存" width="560" height="1217" loading="lazy"></figure>
+      <figure data-lang-zh><img src="img/shot-zh-6.webp" alt="卡面樣式，自己決定" width="560" height="1217" loading="lazy"></figure>
+      <figure data-lang-zh><img src="img/shot-zh-7.webp" alt="現在也有 Mac 版" width="560" height="1217" loading="lazy"></figure>
+      <figure data-lang-en><img src="img/shot-en-1.webp" alt="All your cards, at a glance" width="560" height="1217" loading="lazy"></figure>
+      <figure data-lang-en><img src="img/shot-en-2.webp" alt="Snap a card, details fill in" width="560" height="1217" loading="lazy"></figure>
+      <figure data-lang-en><img src="img/shot-en-3.webp" alt="Grouped by company" width="560" height="1217" loading="lazy"></figure>
+      <figure data-lang-en><img src="img/shot-en-4.webp" alt="Everything on one card" width="560" height="1217" loading="lazy"></figure>
+      <figure data-lang-en><img src="img/shot-en-5.webp" alt="Your card, one scan away" width="560" height="1217" loading="lazy"></figure>
+      <figure data-lang-en><img src="img/shot-en-6.webp" alt="Make the card yours" width="560" height="1217" loading="lazy"></figure>
+      <figure data-lang-en><img src="img/shot-en-7.webp" alt="Now on Mac, too" width="560" height="1217" loading="lazy"></figure>
+    </div>
+    <p class="shots-hint"><span data-lang-zh>← 左右滑動看更多 →</span><span data-lang-en>← Swipe for more →</span></p>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section id="pricing">
+  <div class="wrap">
+    <div class="sec-head" style="text-align:center;margin:0 auto 40px;">
+      <div class="eyebrow" data-lang-zh>定價</div><div class="eyebrow" data-lang-en>Pricing</div>
+      <h2 class="sec-title"><span data-lang-zh>免費開始，付一次就好。</span><span data-lang-en>Start free. Pay once, if ever.</span></h2>
+      <p class="sec-sub" style="margin:0 auto;"><span data-lang-zh>所有功能免費版都有。名片超過 15 張時，一次買斷 Pro 解鎖無限——不訂閱。</span><span data-lang-en>Every feature is in the free plan. When you pass 15 cards, a one-time Pro purchase unlocks unlimited — no subscription.</span></p>
+    </div>
+    <div class="price-grid">
+      <div class="plan free">
+        <div class="pname" data-lang-zh>免費</div><div class="pname" data-lang-en>Free</div>
+        <div class="price"><b>NT$0</b></div>
+        <p class="psub"><span data-lang-zh>下載即用，無需帳號</span><span data-lang-en>Download and go, no account</span></p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-lang-zh>最多 15 張名片</span><span data-lang-en>Up to 15 cards</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-lang-zh>掃描、離線辨識、裝置端 AI</span><span data-lang-en>Scanning, offline recognition, on-device AI</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-lang-zh>我的名片、全部卡面樣式</span><span data-lang-en>My Card and every card style</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-lang-zh>iCloud 同步（iPhone、iPad、Mac）、匯入匯出備份</span><span data-lang-en>iCloud sync across iPhone, iPad &amp; Mac, backup import &amp; export</span></li>
+        </ul>
+        <a class="cta" href="https://apps.apple.com/app/id6790775244" data-appstore><span data-lang-zh>免費下載</span><span data-lang-en>Download free</span></a>
+      </div>
+      <div class="plan pro">
+        <span class="tag">Pro</span>
+        <div class="pname">CardVault Pro</div>
+        <div class="price"><b>NT$150</b><span class="per" data-lang-zh>一次買斷</span><span class="per" data-lang-en>one-time</span></div>
+        <p class="psub"><span data-lang-zh>付一次、永久有效 · 沒有循環扣款</span><span data-lang-en>About US$5 · Pay once, yours forever</span></p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-lang-zh><strong>無限名片張數</strong>，想收多少都行</span><span data-lang-en><strong>Unlimited cards</strong> — keep as many as you like</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-lang-zh>免費版的全部功能</span><span data-lang-en>Everything in Free</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-lang-zh>不是訂閱，不會每月扣款</span><span data-lang-en>Not a subscription — no monthly charges</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-lang-zh>iPhone、iPad、Mac 通用，換機可恢復購買</span><span data-lang-en>Works on iPhone, iPad and Mac — restore on a new device</span></li>
+        </ul>
+        <a class="cta" href="https://apps.apple.com/app/id6790775244" data-appstore><span data-lang-zh>取得 App</span><span data-lang-en>Get the app</span></a>
+      </div>
+    </div>
+    <p class="price-note"><span data-lang-zh>購買透過 App Store 處理、綁定你的 Apple ID，不需另外註冊。超過 15 張後，既有名片照常讀取與匯出，只是要解鎖 Pro 才能再新增。</span><span data-lang-en>Purchases are handled by the App Store and tied to your Apple ID — no separate account. Past 15 cards, your existing cards stay readable and exportable; Pro is only needed to add more.</span></p>
+  </div>
+</section>
+
+<!-- ============ PRIVACY STRIP ============ -->
+<section>
+  <div class="wrap">
+    <div class="privacy-strip">
+      <div class="eyebrow" data-lang-zh>隱私優先</div><div class="eyebrow" data-lang-en>Privacy first</div>
+      <h2><span data-lang-zh>你的人脈，只屬於你。</span><span data-lang-en>Your network stays yours.</span></h2>
+      <p><span data-lang-zh>名片夾不用帳號，名片也不會上傳到開發者的伺服器。你的名片只存在自己的裝置，和你選擇開啟的私人 iCloud。詳見<a href="privacy/">隱私權政策</a>。</span>
+         <span data-lang-en>CardVault needs no account, and your cards are never uploaded to the developer's servers. They live only on your device — and in your own private iCloud, if you turn sync on. See the <a href="privacy/">Privacy Policy</a>.</span></p>
+      <div class="privacy-points">
+        <div class="pp">
+          <b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 17.5h2"/></svg><span data-lang-zh>全程在裝置上</span><span data-lang-en>All on-device</span></b>
+          <span data-lang-zh>掃描、文字辨識與 AI 判斷都在你的裝置上完成，飛航模式也能用。</span><span data-lang-en>Scanning, text recognition and AI all run on your device — even in Airplane Mode.</span>
+        </div>
+        <div class="pp">
+          <b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"/></svg><span data-lang-zh>不用註冊帳號</span><span data-lang-en>No account required</span></b>
+          <span data-lang-zh>不收集姓名、Email 或任何個人資料，打開就能掃。</span><span data-lang-en>No name, email or personal data collected. Just open and scan.</span>
+        </div>
+        <div class="pp">
+          <b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.4-3 8.4-7 9.5-4-1.1-7-5.1-7-9.5V6l7-3z"/><path d="M9.2 12.2l2 2 3.6-4"/></svg><span data-lang-zh>無追蹤、無廣告</span><span data-lang-en>No tracking, no ads</span></b>
+          <span data-lang-zh>沒有任何第三方追蹤、分析或廣告，開發者看不到你的名片。匿名使用統計要你同意才會分享。</span><span data-lang-en>No third-party tracking, analytics or ads. The developer can't see your cards. Anonymous usage stats are shared only if you agree.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq">
+  <div class="wrap faq-wrap">
+    <div class="sec-head" style="text-align:center;margin:0 auto 36px;">
+      <h2 class="sec-title" data-lang-zh>常見問題</h2>
+      <h2 class="sec-title" data-lang-en>Questions</h2>
+    </div>
+    <div class="faq">
+      <details class="qa" open>
+        <summary><span><span data-lang-zh>掃描名片需要連網路嗎？</span><span data-lang-en>Does scanning need an internet connection?</span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="ans"><span data-lang-zh>不需要。文字辨識與欄位判斷全部在你的裝置上離線完成，飛航模式也能用。在支援 Apple Intelligence 的裝置上，會改用裝置端 AI 判斷姓名、公司與職稱，同樣不連網、資料不離開手機。</span><span data-lang-en>No. Text recognition and field detection run entirely offline on your device — even in Airplane Mode. On devices that support Apple Intelligence, on-device AI identifies names, companies and titles; it doesn't go online either, and your data never leaves your phone.</span></div>
+      </details>
+      <details class="qa">
+        <summary><span><span data-lang-zh>需要註冊帳號嗎？</span><span data-lang-en>Do I need an account?</span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="ans"><span data-lang-zh>不用。沒有帳號、不必填 Email，下載打開就能掃。想在 iPhone、iPad 與 Mac 之間同步，開啟 iCloud 同步即可，用的是你自己的 Apple ID。</span><span data-lang-en>No. There's no account and no email to fill in — just download and scan. To sync across your iPhone, iPad and Mac, turn on iCloud sync; it uses your own Apple ID.</span></div>
+      </details>
+      <details class="qa">
+        <summary><span><span data-lang-zh>我的名片資料存在哪裡？</span><span data-lang-en>Where is my card data stored?</span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="ans"><span data-lang-zh>預設只存在你的裝置上。開啟 iCloud 同步後，會另存一份到你自己的私人 iCloud——仍然不是開發者的伺服器，開發者無法讀取。詳見<a href="privacy/">隱私權政策</a>。</span><span data-lang-en>On your device only, by default. With iCloud sync on, a copy is kept in your own private iCloud — still not a developer server, and the developer can't read it. See the <a href="privacy/">Privacy Policy</a>.</span></div>
+      </details>
+      <details class="qa">
+        <summary><span><span data-lang-zh>名片夾免費嗎？Pro 是訂閱嗎？</span><span data-lang-en>Is CardVault free? Is Pro a subscription?</span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="ans"><span data-lang-zh>免費下載，所有功能都能用，最多可存 15 張名片。想收更多時，Pro 一次買斷 NT$150 解鎖無限張數——不是訂閱，不會每月扣款。詳見上方<a href="#pricing">定價</a>。</span><span data-lang-en>It's free to download with every feature included, for up to 15 cards. To keep more, Pro is a one-time purchase (NT$150, about US$5) that unlocks unlimited cards — not a subscription. See <a href="#pricing">Pricing</a> above.</span></div>
+      </details>
+      <details class="qa">
+        <summary><span><span data-lang-zh>有 Mac 版嗎？要另外買嗎？</span><span data-lang-en>Is there a Mac version? Do I pay again?</span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="ans"><span data-lang-zh>有。在 Mac 的 App Store 搜尋「名片夾」就能下載，需要 macOS 14 以上。不用另外買：Pro 在 iPhone、iPad、Mac 通用，用同一個 Apple ID 就能解鎖。開啟 iCloud 同步，名片在每台裝置上都一樣。</span><span data-lang-en>Yes. Get it from the Mac App Store (macOS 14 or later). You don't pay again: Pro works on iPhone, iPad and Mac with the same Apple ID. Turn on iCloud Sync and your cards are the same on every device.</span></div>
+      </details>
+    </div>
+    <p class="faq-more"><a href="support/"><span data-lang-zh>看所有常見問題與支援 →</span><span data-lang-en>All questions &amp; support →</span></a></p>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final-cta" id="get">
+  <div class="wrap">
+    <h2><span data-lang-zh>把那疊名片，收進口袋。</span><span data-lang-en>Put that stack of cards in your pocket.</span></h2>
+    <p><span data-lang-zh>免費下載，無需註冊。從第一張名片開始。</span><span data-lang-en>Free to download, no account needed. Start with a single card.</span></p>
+    <div class="hero-cta">
+      <a class="appstore" href="https://apps.apple.com/app/id6790775244" data-appstore>
+        <svg class="apple" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+        <span class="lbl"><small data-lang-zh>下載</small><small data-lang-en>Download on the</small><b>App Store</b></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site">
+  <div class="wrap foot">
+    <a href="#top" class="logo"><img src="icon.png" alt=""><span class="app-name" data-lang-zh>名片夾 CardVault</span><span class="app-name" data-lang-en>CardVault</span></a>
+    <div class="foot-links">
+      <a href="#features"><span data-lang-zh>功能</span><span data-lang-en>Features</span></a>
+      <a href="#pricing"><span data-lang-zh>定價</span><span data-lang-en>Pricing</span></a>
+      <a href="changelog/"><span data-lang-zh>更新紀錄</span><span data-lang-en>Changelog</span></a>
+      <a href="support/"><span data-lang-zh>支援</span><span data-lang-en>Support</span></a>
+      <a href="privacy/"><span data-lang-zh>隱私權</span><span data-lang-en>Privacy</span></a>
+      <a href="mailto:abelhu.tw@gmail.com"><span data-lang-zh>聯絡我們</span><span data-lang-en>Contact</span></a>
+      <button class="lang" data-lang-zh onclick="setLang('en')">English</button>
+      <button class="lang" data-lang-en onclick="setLang('zh')">中文</button>
+    </div>
+    <div class="foot-copy">© 2026 XUAN-CHEN HU · <span data-lang-zh>名片夾 CardVault</span><span data-lang-en>CardVault</span></div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

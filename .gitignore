@@ -1,2 +1,4 @@
 .DS_Store
 .wrangler/
+.dist/
+__pycache__/

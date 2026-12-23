@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generate cardvault-site/changelog/index.html from the app repo's user-facing changelog.
+Generate cardvault-site/_src/changelog/index.html (bilingual source; build.py splits it) from the app repo's user-facing changelog.
 
 Source of truth: ../docs/changelog.md  (CardVault app repo; the site lives in CardVault/cardvault-site).
 Run from anywhere:  python3 build-changelog.py
@@ -11,7 +11,7 @@ Source format (see that file's header):
     <summary zh> || <summary en>
     - <item zh> || <item en>
 
-The page chrome (head, header, menu, footer) is copied from privacy/index.html,
+The page chrome (head, header, menu, footer) is copied from _src/privacy/index.html,
 so the changelog always matches the rest of the site.
 """
 
@@ -22,8 +22,8 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_SRC = os.path.normpath(os.path.join(HERE, "..", "docs", "changelog.md"))
-CHROME = os.path.join(HERE, "privacy", "index.html")
-OUT = os.path.join(HERE, "changelog", "index.html")
+CHROME = os.path.join(HERE, "_src", "privacy", "index.html")
+OUT = os.path.join(HERE, "_src", "changelog", "index.html")
 
 MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July",
              "August", "September", "October", "November", "December"]
