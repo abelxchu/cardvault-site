@@ -129,7 +129,7 @@ def main():
     with open(CHROME, encoding="utf-8") as f:
         chrome = f.read()
     start = chrome.index('<main>')
-    end = chrome.index('<footer class="site">')
+    end = chrome.index('<footer class="end">')
     page = chrome[:start] + BODY.replace("__SIDEBAR__", sidebar).replace("__ARTICLES__", articles) + chrome[end:]
     # 品牌名沿用 privacy 頁的 <title>（由 sync-branding.sh 維護）
     brand_zh = re.search(r"<title>[^<]*· ([^<]*)</title>", chrome).group(1)

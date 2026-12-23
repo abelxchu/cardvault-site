@@ -1,0 +1,27 @@
+/* 全站共用：字型、頁首、頁尾。首頁另外用 home.css，其他頁另外用 site.css。 */
+/* Inter（SIL OFL 授權）放在自己的網站，不連 Google Fonts */
+@font-face{
+  font-family:'Inter';font-style:normal;font-weight:400 900;font-display:swap;
+  src:url(inter-v21-latin.woff2) format('woff2');
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+:root{--navy:#1a2440;--cream:#f1ece2}
+.in{max-width:1240px;margin:auto;padding-inline:max(5vw,20px)}
+:focus-visible{outline:3px solid #8fb3f0;outline-offset:3px;border-radius:6px}
+
+.top,.end{background:var(--navy);color:#fff;font-size:17px;line-height:1.75}
+.top{overflow:clip}
+.bar{display:flex;align-items:center;gap:28px;padding-block:22px;font-size:15px}
+.bar .brand{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:600;margin-right:auto;opacity:1;white-space:nowrap}
+.bar img{width:30px;height:30px;border-radius:7px}
+.bar a{text-decoration:none;opacity:.85;padding-block:8px}.bar a:not(.brand):hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.bar a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.get{display:inline-flex;align-items:center;gap:11px;background:var(--cream);color:#161b2c;text-decoration:none;font-weight:600;border-radius:12px;padding:14px 24px;transition:background .2s}
+.get:hover{background:#fff}.get svg{width:17px;margin-top:-3px}
+
+.end .row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:28px;padding-block:72px 56px}
+.end nav{display:flex;flex-wrap:wrap;gap:8px 26px;border-top:1px solid #ffffff26;padding-block:24px 40px;font-size:15px;color:#cfd6e8}.end nav a{text-decoration:none}.end nav a:hover{text-decoration:underline}.end nav .copy{margin-left:auto}
+.end h2{margin:0;font-size:clamp(28px,3.3vw,42px);font-weight:600;line-height:1.25;letter-spacing:.005em}
+
+@media(max-width:820px){.bar .hide{display:none}.end nav .copy{margin-left:0;width:100%}}
+.lang-bar{display:block;padding:10px 16px;text-align:center;font-size:14px;font-weight:600;color:#fff;background:#0b1020;text-decoration:none;}

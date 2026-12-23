@@ -5,56 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>隱私權政策 · 名片夾 CardVault</title>
 <meta name="description" content="名片夾（CardVault）隱私權政策：名片資料保存於你的裝置，免帳號、名片不上傳、無追蹤；名片辨識（含 Apple Intelligence）全程在裝置上完成。">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#1a2440">
 <link rel="icon" href="../icon.png" type="image/png">
 <link rel="apple-touch-icon" href="../icon.png">
 <link rel="preload" href="../assets/inter-v21-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/chrome.css">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
 
-<header class="site ruled" id="siteHeader">
-  <div class="wrap nav">
-    <a href="../" class="logo"><img src="../icon.png" alt=""><span class="app-name" data-lang-zh>名片夾 CardVault</span><span class="app-name" data-lang-en>CardVault</span></a>
-    <div class="nav-right">
-      <a class="btn btn-dark btn-getapp" href="https://apps.apple.com/app/id6790775244">
-        <svg class="apple" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-        <span class="txt" data-lang-zh>取得 App</span><span class="txt" data-lang-en>Get the app</span>
-      </a>
-      <button class="btn btn-ghost btn-menu" id="menuBtn" aria-haspopup="true" aria-expanded="false" aria-label="Menu">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-        <span class="txt" data-lang-zh>選單</span><span class="txt" data-lang-en>Menu</span>
-      </button>
-    </div>
+<header class="top">
+  <div class="in">
+    <nav class="bar">
+      <a class="brand" href="../"><img src="../icon.png" alt="" width="256" height="256"><span class="app-name" data-lang-zh>名片夾 CardVault</span><span class="app-name" data-lang-en>CardVault</span></a>
+      <a class="hide" href="../#features"><span data-lang-zh>功能</span><span data-lang-en>Features</span></a>
+      <a class="hide" href="../#mac"><span data-lang-zh>Mac 版</span><span data-lang-en>Mac</span></a>
+      <a class="hide" href="../#pricing"><span data-lang-zh>定價</span><span data-lang-en>Pricing</span></a>
+      <a href="../support/"><span data-lang-zh>支援</span><span data-lang-en>Support</span></a>
+      <button class="lang" data-lang-zh>English</button><button class="lang" data-lang-en>中文</button>
+    </nav>
   </div>
 </header>
-
-<div class="menu-scrim" id="menuScrim"></div>
-<div class="menu-panel" id="menuPanel" role="dialog" aria-modal="true" aria-label="Menu">
-  <div class="menu-head">
-    <span data-lang-zh>選單</span><span data-lang-en>Menu</span>
-    <button class="menu-x" id="menuClose" aria-label="Close">
-      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
-    </button>
-  </div>
-  <nav>
-    <a href="../"><span data-lang-zh>總覽</span><span data-lang-en>Overview</span></a>
-    <a href="../#features"><span data-lang-zh>功能</span><span data-lang-en>Features</span></a>
-    <a href="../#faq"><span data-lang-zh>常見問題</span><span data-lang-en>Questions</span></a>
-    <a href="../#pricing"><span data-lang-zh>定價</span><span data-lang-en>Pricing</span></a>
-    <a href="../changelog/"><span data-lang-zh>更新紀錄</span><span data-lang-en>Changelog</span></a>
-  </nav>
-  <div class="menu-foot">
-    <div class="menu-foot-links">
-      <a href="../support/"><span data-lang-zh>支援</span><span data-lang-en>Support</span></a>
-      <a href="../privacy/"><span data-lang-zh>隱私權</span><span data-lang-en>Privacy</span></a>
-      <a href="mailto:abelhu.tw@gmail.com"><span data-lang-zh>聯絡我們</span><span data-lang-en>Contact</span></a>
-    </div>
-    <button class="lang" data-lang-zh onclick="setLang('en')">English</button>
-    <button class="lang" data-lang-en onclick="setLang('zh')">中文</button>
-  </div>
-</div>
 
 <main>
 <div class="wrap doc-head">
@@ -236,20 +207,17 @@
 
 </main>
 
-<footer class="site">
-  <div class="wrap foot">
-    <a href="../" class="logo"><img src="../icon.png" alt=""><span class="app-name" data-lang-zh>名片夾 CardVault</span><span class="app-name" data-lang-en>CardVault</span></a>
-    <div class="foot-links">
-      <a href="../#features"><span data-lang-zh>功能</span><span data-lang-en>Features</span></a>
-      <a href="../#pricing"><span data-lang-zh>定價</span><span data-lang-en>Pricing</span></a>
+<footer class="end">
+  <div class="in">
+    <div class="row"><h2><span data-lang-zh>開始使用名片夾</span><span data-lang-en>Get started with CardVault</span></h2><a class="get" href="https://apps.apple.com/app/id6790775244"><svg viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span data-lang-zh>在 App Store 下載</span><span data-lang-en>Download on the App Store</span></a></div>
+    <nav>
       <a href="../changelog/"><span data-lang-zh>更新紀錄</span><span data-lang-en>Changelog</span></a>
       <a href="../support/"><span data-lang-zh>支援</span><span data-lang-en>Support</span></a>
       <a href="../privacy/"><span data-lang-zh>隱私權</span><span data-lang-en>Privacy</span></a>
       <a href="mailto:abelhu.tw@gmail.com"><span data-lang-zh>聯絡我們</span><span data-lang-en>Contact</span></a>
-      <button class="lang" data-lang-zh onclick="setLang('en')">English</button>
-      <button class="lang" data-lang-en onclick="setLang('zh')">中文</button>
-    </div>
-    <div class="foot-copy">© 2026 XUAN-CHEN HU · <span data-lang-zh>名片夾 CardVault</span><span data-lang-en>CardVault</span></div>
+      <button class="lang" data-lang-zh>English</button><button class="lang" data-lang-en>中文</button>
+      <span class="copy">© 2026 XUAN-CHEN HU</span>
+    </nav>
   </div>
 </footer>
 

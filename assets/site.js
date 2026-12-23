@@ -1,4 +1,4 @@
-// 名片夾 CardVault 官網共用腳本：語言切換、選單、頁首陰影。
+// 名片夾 CardVault 官網共用腳本：語言切換。
 // 中英文是各自獨立的網址（/ 與 /en/），由 build.py 從 _src/ 拆出來。
 (function(){
   var isEn = document.documentElement.lang === 'en';
@@ -22,26 +22,5 @@
     bar.textContent = 'View this page in English →';
     bar.addEventListener('click', function(){ save('en'); });
     document.body.insertBefore(bar, document.body.firstChild);
-  }
-})();
-
-(function(){
-  var menuBtn = document.getElementById('menuBtn');
-  var panel = document.getElementById('menuPanel');
-  var scrim = document.getElementById('menuScrim');
-  if (menuBtn && panel && scrim) {
-    var openMenu = function(){ panel.classList.add('open'); scrim.classList.add('open'); menuBtn.setAttribute('aria-expanded','true'); };
-    var closeMenu = function(){ panel.classList.remove('open'); scrim.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false'); };
-    menuBtn.addEventListener('click', function(){ panel.classList.contains('open') ? closeMenu() : openMenu(); });
-    document.getElementById('menuClose').addEventListener('click', closeMenu);
-    scrim.addEventListener('click', closeMenu);
-    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeMenu(); });
-    Array.prototype.forEach.call(panel.querySelectorAll('nav a'), function(a){ a.addEventListener('click', closeMenu); });
-  }
-
-  var header = document.getElementById('siteHeader');
-  if (header) {
-    var onScroll = function(){ header.classList.toggle('scrolled', window.scrollY > 8); };
-    onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
   }
 })();

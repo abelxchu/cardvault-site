@@ -192,6 +192,7 @@ def not_found():
 <meta name="robots" content="noindex">
 <title>找不到這一頁 · 名片夾 CardVault</title>
 <link rel="icon" href="/icon.png" type="image/png">
+<link rel="stylesheet" href="/assets/chrome.css">
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
