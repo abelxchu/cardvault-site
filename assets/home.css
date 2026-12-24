@@ -53,11 +53,11 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 .score{display:flex;justify-content:center;align-items:center;margin-top:30px}.score svg{height:176px;fill:url(#leaf)}.score svg:last-child{transform:scaleX(-1)}.score span{margin-inline:2px;color:var(--soft);font-size:15px;line-height:1.5}.score b{display:block;margin-bottom:12px;font-size:84px;line-height:1;font-weight:600;letter-spacing:-.03em;color:var(--ink)}
 .says{display:grid;grid-template-columns:repeat(20,1fr);gap:16px;margin-top:52px;list-style:none}
 .rv .says{text-align:left}.says li{grid-column:span 4;display:flex;flex-direction:column;justify-content:space-between;gap:20px;min-height:150px;padding:20px 22px 16px;border-radius:12px;background:var(--note);color:var(--ink)}
-.says .w{grid-column:span 6}
+.says .w{grid-column:span 8}
 .says blockquote{margin:0;text-wrap:pretty;font-size:16px;line-height:1.7;font-weight:500}
 .says li p{font-size:13px;line-height:1.5;color:var(--soft)}
 @media(max-width:1000px){
- .says{grid-template-columns:1fr 1fr;gap:12px}.says li{grid-column:auto;min-height:0}.says .w,.says li:last-child{grid-column:1/-1}
+ .says{grid-template-columns:1fr 1fr;grid-auto-flow:dense;gap:12px}.says li{grid-column:auto;min-height:0}.says .w{grid-column:1/-1}
 }
 
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,6vw,96px)}
