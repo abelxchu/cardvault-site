@@ -54,6 +54,7 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 .says{display:grid;grid-template-columns:repeat(20,1fr);gap:16px;margin-top:52px;list-style:none}
 .rv .says{text-align:left}.says li{grid-column:span 4;display:flex;flex-direction:column;justify-content:space-between;gap:20px;min-height:150px;padding:20px 22px 16px;border-radius:12px;background:var(--note);color:var(--ink)}
 .says .w{grid-column:span 8}
+.rv .tr{margin-top:22px;font-size:13px;color:var(--soft)}
 .says blockquote{margin:0;text-wrap:pretty;font-size:16px;line-height:1.7;font-weight:500}
 .says li p{font-size:13px;line-height:1.5;color:var(--soft)}
 @media(max-width:1000px){
